@@ -249,6 +249,7 @@ class FeeCollectorContractDataFetcher(DataFetcher):
             "getTotalRewardsForWeek": self._get_hex_view,
             "getLastLockedTokensAddWeek": self._get_int_view,
             "getLockedTokensPerBlock": self._get_int_view,
+            "getLockedTokensPerEpoch": self._get_int_view,
             "getLockingScAddress": self._get_hex_view,
             "getLockEpochs": self._get_int_view,
             "getEnergyFactoryAddress": self._get_hex_view,
